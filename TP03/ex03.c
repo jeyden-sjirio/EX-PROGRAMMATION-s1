@@ -21,12 +21,3 @@ void	ft_triangle_v2(int number)
 		x++;
 	}
 }
-
-int	main(void)
-{
-	ft_triangle_v2(4);
-	write(1, "\n", 1);
-	ft_triangle_v2(0);
-	write(1, "\n", 0);
-	return (0);
-}

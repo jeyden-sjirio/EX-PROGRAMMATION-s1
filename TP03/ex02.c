@@ -18,12 +18,3 @@ void	ft_triangle(int number)
 		line++;
 	}
 }
-
-int	main(void)
-{
-	ft_triangle(4);
-	ft_triangle(0);
-	ft_triangle(0);
-	ft_triangle(-3);
-	return (0);
-}

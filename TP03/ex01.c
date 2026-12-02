@@ -26,16 +26,3 @@ void	ft_print_even_numbers_in_range(int start, int end)
 		start += step;
 	}
 }
-
-int	main(void)
-{
-	ft_print_even_numbers_in_range(1, 10);
-	printf("\n");
-	ft_print_even_numbers_in_range(10, 1);
-	printf("\n");
-	ft_print_even_numbers_in_range(3, 3);
-	printf("\n");
-	ft_print_even_numbers_in_range(-3, 3);
-	printf("\n");
-	return (0);
-}
