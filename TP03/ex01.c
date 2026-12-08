@@ -11,27 +11,18 @@ static void	print_even(int n, int *first)
 void	ft_print_even_numbers_in_range(int start, int end)
 {
 	int	first;
-	int	n;
+	int	step;
 
 	first = 1;
-	n = start;
-	if (start <= end)
+	step = 1;
+	if (start > end)
+		step = -1;
+	while (start != end)
 	{
-		while (n <= end)
-		{
-			if (n % 2 == 0)
-				print_even(n, &first);
-			n++;
-		}
+		if (start % 2 == 0)
+			print_even(start, &first);
+		start = start + step;
 	}
-	else
-	{
-		while (n >= end)
-		{
-			if (n % 2 == 0)
-				print_even(n, &first);
-			n--;
-		}
-	}
-}  
-
+	if (end % 2 == 0)
+		print_even(end, &first);
+}
