@@ -16,7 +16,9 @@ static int	is_prime(int number)
 
 int	ft_find_next_prime(int number)
 {
-	while (is_prime(number) == 0)
+	if (number < 2)
+		return (2);
+	while (!is_prime(number))
 		number++;
 	return (number);
 }

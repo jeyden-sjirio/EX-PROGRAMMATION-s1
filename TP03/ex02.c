@@ -14,7 +14,9 @@ void	ft_triangle(int number)
 			write(1, "*", 1);
 			col++;
 		}
-		write(1, "\n", 1);
+		if (line < number)
+			write(1, "\n", 1);
 		line++;
 	}
 }
+

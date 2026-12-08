@@ -7,7 +7,7 @@ int	ft_power(int number, int power)
 	result = 1;
 	while (power > 0)
 	{
-		result *= number;
+		result = result * number;
 		power--;
 	}
 	return (result);
